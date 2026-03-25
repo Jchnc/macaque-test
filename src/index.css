@@ -1,0 +1,52 @@
+@import "tailwindcss";
+@import "./assets/fonts/inter/inter.css";
+
+@theme {
+  /* Main Color Scheme */
+  --color-mc-primary: #4caf4f;
+  --color-mc-primary-100: #28cb8b;
+  --color-mc-primary-200: #43a046;
+  --color-mc-primary-300: #237d31;
+  --color-mc-primary-400: #1b5e1f;
+  --color-mc-primary-500: #103e13;
+  --color-mc-primary-600: #66bb69;
+  --color-mc-primary-700: #81c784;
+  --color-mc-primary-800: #a5d6a7;
+  --color-mc-primary-900: #c8e6c9;
+  --color-mc-primary-1000: #e8f5e9;
+  --color-mc-secondary: #263238;
+  --color-mc-info: #2194f3;
+  /* Actions */
+  --color-mc-warning: #fbc02d;
+  --color-mc-error: #e53835;
+  --color-mc-success: #2e7d31;
+  /* neutral */
+  --color-mc-neutral-100: #263238;
+  --color-mc-neutral-200: #4d4d4d;
+  --color-mc-neutral-300: #717171;
+  --color-mc-neutral-400: #88939e;
+  --color-mc-neutral-500: #abbed1;
+  --color-mc-neutral-600: #f5f7fa;
+  --color-mc-neutral-700: #ffffff;
+
+  --font-sans: "InterVariable", system-ui, sans-serif;
+}
+
+@utility container {
+  margin-inline: auto;
+  padding-inline: 1.5rem;
+
+  @media (min-width: 768px) {
+    max-width: 720px;
+  }
+  @media (min-width: 1024px) {
+    max-width: 960px;
+  }
+  @media (min-width: 1280px) {
+    max-width: 1170px;
+  }
+}
+
+body {
+  font-family: var(--font-sans);
+}
